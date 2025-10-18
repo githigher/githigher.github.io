@@ -1,0 +1,92 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f8ff;
+}
+
+h1 {
+    color: #333;
+}
+
+#game-container {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.bank {
+    width: 200px;
+    height: 300px;
+    border: 2px solid #8b4513;
+    background-color: #90ee90;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#river {
+    width: 300px;
+    height: 320px;
+    background-color: #add8e6;
+    position: relative;
+}
+
+#boat {
+    width: 100px;
+    height: 50px;
+    background-color: #d2b48c;
+    border: 2px solid #8b4513;
+    position: absolute;
+    bottom: 50px;
+    transition: left 1s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boat-left {
+    left: 20px;
+}
+
+.boat-right {
+    left: 180px;
+}
+
+.item {
+    cursor: pointer;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    user-select: none;
+    width: 80px;
+    text-align: center;
+}
+
+.item.in-boat {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#cross-river-btn, #reset-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 18px;
+    color: red;
+    height: 25px;
+}

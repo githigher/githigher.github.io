@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>农夫过河</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>农夫过河游戏</h1>
+    <div id="game-container">
+        <div id="left-bank" class="bank">
+            <div id="farmer" class="item" onclick="moveItem('farmer')">农夫</div>
+            <div id="wolf" class="item" onclick="moveItem('wolf')">狼</div>
+            <div id="goat" class="item" onclick="moveItem('goat')">羊</div>
+            <div id="cabbage" class="item" onclick="moveItem('cabbage')">白菜</div>
+        </div>
+        <div id="river">
+            <div id="boat" class="boat-left"></div>
+        </div>
+        <div id="right-bank" class="bank"></div>
+    </div>
+    <button id="cross-river-btn" onclick="crossRiver()">过河</button>
+    <div id="message"></div>
+    <button id="reset-btn" onclick="resetGame()">重新开始</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
